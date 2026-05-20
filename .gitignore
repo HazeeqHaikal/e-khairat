@@ -1,0 +1,46 @@
+# ──────────────────────────────────────────
+# e-Khairat — .gitignore
+# ──────────────────────────────────────────
+
+# ── Sensitive config (real credentials) ──
+config.php
+CREDENTIALS.md
+
+# ── Uploaded user files ───────────────────
+uploads/admin/*
+uploads/profile/*
+uploads/receipts/*
+uploads/surat_kematian/*
+uploads/surat_pengesahan/*
+
+# Keep upload directories in git (for folder structure)
+!uploads/admin/.gitkeep
+!uploads/profile/.gitkeep
+!uploads/receipts/.gitkeep
+!uploads/surat_kematian/.gitkeep
+!uploads/surat_pengesahan/.gitkeep
+
+# ── SQL backups (periodic, not needed) ───
+sql/backups/
+
+# ── macOS system files ────────────────────
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ── Editor / IDE ──────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── PHP / runtime ─────────────────────────
+*.log
+error_log
+
+# ── Composer (not used yet) ───────────────
+vendor/
+composer.lock
